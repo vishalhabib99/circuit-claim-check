@@ -4,7 +4,7 @@ Checks whether a quantum circuit an AI agent says it built **is the circuit it w
 
 Agents now write Qiskit code and call quantum MCP tools. A wrong circuit still runs: it returns measurement counts that look plausible, and nothing errors. The mistakes are specific and easy to make. Qiskit orders bits little-endian, so `|01>` means q[0]=1. A controlled-RZ is not a controlled-phase gate. The inverse QFT isn't the QFT. Control and target get swapped. This grades the circuit itself, not the agent's description of it.
 
-> Status: **v0, grader and task sets only. No agent has been run yet.** The [preregistration](PREREGISTRATION.md) (hypotheses, metrics, pass bars) was committed before any agent run.
+> Status: **v0 complete: grader, task sets and 6 agent runs (Sonnet and Haiku), [results below](#results).** The [preregistration](PREREGISTRATION.md) (hypotheses, metrics, pass bars) was committed before any agent run, and each later run was preregistered as an amendment first.
 
 ## How it grades
 
